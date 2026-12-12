@@ -58,14 +58,48 @@ footer{margin-top:40px;background:#0F172A;color:rgba(255,255,255,.85);padding:28
 footer .gold{color:#E2B857;font-weight:700}
 footer a.btn{display:inline-block;background:#06C755;color:#fff;font-weight:700;border-radius:999px;padding:9px 22px;margin-top:8px;line-height:1.4}
 </style>
-</head>
+<style id="design-v2">
+:root{--ink:#070B14;--navy:#0D1626;--gold:#C59B27;--gold2:#E2B857;--cream:#F3EDDD;--muted:#A9B4C6}
+html{background:var(--ink)}
+body{background:radial-gradient(900px 460px at 85% -80px,rgba(197,155,39,.18),transparent 60%),linear-gradient(180deg,#0A1120,#070B14 45%,#0A0F1C)!important;color:#E8ECF4!important;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+ background:repeating-linear-gradient(180deg,transparent 0 34px,rgba(226,184,87,.045) 34px 35px,transparent 35px 42px,rgba(226,184,87,.03) 42px 43px,transparent 43px 50px,rgba(226,184,87,.045) 50px 51px,transparent 51px 58px,rgba(226,184,87,.03) 58px 59px,transparent 59px 66px,rgba(226,184,87,.045) 66px 67px,transparent 67px 110px)}
+header,.wrap,footer{position:relative;z-index:1}
+header{position:relative;overflow:hidden;padding-bottom:64px!important;
+ background:radial-gradient(560px 220px at 82% 0%,rgba(226,184,87,.32),transparent 62%),linear-gradient(120deg,#05080F,#101E36 55%,#1A2C4E)!important;
+ border-bottom:1px solid rgba(197,155,39,.4)}
+h1{color:var(--cream)} h2,h3{color:var(--cream)!important}
+p,li{color:#C4CEDD!important}
+.toolbar{background:rgba(7,11,20,.88)!important;border-bottom:1px solid rgba(197,155,39,.3)!important}
+nav.cats a{background:#12203A!important;color:var(--cream)!important;border-color:rgba(197,155,39,.35)!important}
+#q,.lookup input{background:#0D1626!important;color:#fff!important;border-color:var(--gold)!important}
+.card{background:linear-gradient(160deg,rgba(24,38,64,.94),rgba(13,22,38,.97))!important;border:1px solid rgba(197,155,39,.28)!important;
+ box-shadow:0 20px 42px rgba(0,0,0,.48)!important;color:#E8ECF4}
+.card img{background:#F5F1E6!important}
+.desc{color:#B9C4D6!important}.note{color:var(--muted)!important}
+#result{background:rgba(197,155,39,.14)!important;border-color:rgba(226,184,87,.55)!important;color:#F3EDDD}
+#result b{color:var(--gold2)!important}
+th{background:#0A1120!important;color:var(--gold2)!important} td{border-color:rgba(197,155,39,.25)!important;color:#D8DFEC}
+footer{background:#05080F!important;border-top:1px solid rgba(197,155,39,.35)}
+
+.piano-keys{position:absolute;left:0;right:0;bottom:0;height:44px;pointer-events:none;
+ background:
+  repeating-linear-gradient(90deg,#0B0F1A 0 14px,transparent 14px 42px),
+  repeating-linear-gradient(90deg,#F5EFE0 0 40px,#C9BFA6 40px 42px);
+ background-size:100% 58%,100% 100%;background-repeat:no-repeat;
+ background-position:0 0,0 0;opacity:.92;
+ box-shadow:0 -6px 18px rgba(0,0,0,.45) inset}
+.piano-keys::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,14,26,.55),transparent 45%)}
+
+header .piano-keys{height:38px}
+</style></head>
 <body>
 <header><div class="wrap">
 <a class="back" href="index.html">← 回紀尚志電子名片</a>
 <h1>台中樂器選購 <span class="gold">136 款精選樂器</span></h1>
 <p class="intro">我是紀尚志，功學社台中音樂中心台中店門市兼鋼琴調音服務課店長。這裡彙整門市精選樂器：台中鋼琴與數位鋼琴推薦、電子琴、薩克斯風與長笛等管樂器、小提琴等弦樂器、爵士鼓與打擊樂器、吉他與烏克麗麗、口琴、直笛與樂器配件，歡迎來店試奏比較，找到最適合您的一把琴。</p>
 <p class="meta">功學社台中音樂中心｜台中市中區市府路97號<br>加 LINE 詢問：<a href="https://line.me/ti/p/~gsjkevin" target="_blank" rel="noopener" style="color:#E2B857;font-weight:700">gsjkevin</a>　電話：<a href="tel:0912588734" style="color:#E2B857">0912-588-734</a></p>
-</div></header>
+</div><div class="piano-keys" aria-hidden="true"></div></header>
 <div class="toolbar"><div class="wrap">
 <input id="q" type="search" placeholder="搜尋樂器：例如 薩克斯風、CVP、烏克麗麗、口琴…" aria-label="搜尋樂器">
 <nav class="cats"><a href="#piano">鋼琴<span>10</span></a><a href="#digital-piano">數位鋼琴<span>8</span></a><a href="#keyboard">電子琴<span>4</span></a><a href="#wind">管樂器<span>36</span></a><a href="#strings">弦樂器<span>10</span></a><a href="#drums">鼓類樂器<span>27</span></a><a href="#guitar">吉他<span>17</span></a><a href="#percussion">打擊樂器<span>6</span></a><a href="#harmonica">口琴<span>8</span></a><a href="#recorder">直笛<span>4</span></a><a href="#accessories">樂器配件<span>6</span></a></nav>
