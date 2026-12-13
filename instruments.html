@@ -1485,5 +1485,20 @@ document.getElementById('cmp-go').onclick=function(){
 document.getElementById('cmp-close').onclick=function(){document.getElementById('cmp-modal').style.display='none';};
 })();
 </script>
+
+<style>body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}img{-webkit-user-drag:none}input,textarea{-webkit-user-select:text;user-select:text}</style>
+<script>
+document.addEventListener('contextmenu',function(e){e.preventDefault();});
+document.addEventListener('copy',function(e){e.preventDefault();});
+document.addEventListener('cut',function(e){e.preventDefault();});
+document.addEventListener('dragstart',function(e){e.preventDefault();});
+document.addEventListener('keydown',function(e){
+ var k=(e.key||'').toLowerCase();
+ if((e.ctrlKey||e.metaKey)&&['c','x','s','u','p'].indexOf(k)>=0){e.preventDefault();}
+ if(k==='f12'){e.preventDefault();}
+ if((e.ctrlKey||e.metaKey)&&e.shiftKey&&['i','j','c'].indexOf(k)>=0){e.preventDefault();}
+});
+</script>
+<div style="text-align:center;color:#8B97AC;font-size:12px;padding:14px 16px 30px;line-height:1.8">© 2026 紀尚志 Kevin Chi／功學社台中音樂中心 版權所有<br>本站文字、圖片、文章與功能設計，未經授權不得複製、轉載或仿作類似網站。</div>
 </body>
 </html>
