@@ -1058,15 +1058,12 @@ main .text-slate-800,main .text-slate-900,main .text-navy-900,main .text-navy-95
 main a{transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
 main a:hover{transform:translateY(-1px)}
 /* Hero banner: taller, piano imagery */
-main article>div:first-child{height:12.5rem!important;
- background:
-  radial-gradient(520px 200px at 78% 8%,rgba(226,184,87,.34),transparent 62%),
-  linear-gradient(120deg,#05080F 0%,#101E36 52%,#1A2C4E 78%,#0A1120 100%)!important}
+main article>div:first-child{height:12.5rem!important;background:url(notes-bg.jpg?v=3) center 35%/cover no-repeat!important}
 @media(min-width:640px){main article>div:first-child{height:14rem!important}}
 .hero-grand{display:none;position:absolute;right:-6px;bottom:34px;width:min(62%,340px);opacity:.9;pointer-events:none;filter:drop-shadow(0 10px 22px rgba(0,0,0,.55))}
 .hero-staff{position:absolute;left:0;right:0;top:16px;height:56px;pointer-events:none;opacity:.55;
  background:repeating-linear-gradient(180deg,rgba(226,184,87,.35) 0 1px,transparent 1px 11px)}
-.h-28{height:11rem!important;background:url(notes-bg.jpg?v=2) center 35%/cover no-repeat!important}.hero-note{display:none;position:absolute;color:rgba(226,184,87,.75);font-family:serif;pointer-events:none;line-height:1}
+.hero-note{display:none;position:absolute;color:rgba(226,184,87,.75);font-family:serif;pointer-events:none;line-height:1}
 #display-avatar{border-color:var(--gold2)!important;box-shadow:0 14px 34px rgba(0,0,0,.55),0 0 0 5px rgba(197,155,39,.18)!important;object-position:center 8%!important}
 
 .piano-keys{display:none;position:absolute;left:0;right:0;bottom:0;height:44px;pointer-events:none;
@@ -1079,7 +1076,7 @@ main article>div:first-child{height:12.5rem!important;
 .piano-keys::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,14,26,.55),transparent 45%)}
 
 footer{color:#8B97AC!important}
-footer::before{content:"";display:block;height:30px;margin:0 auto 18px;max-width:42rem;border-radius:6px;opacity:.85;
+footer::before{content:"";display:none;height:30px;margin:0 auto 18px;max-width:42rem;border-radius:6px;opacity:.85;
  background:repeating-linear-gradient(90deg,#0B0F1A 0 10px,transparent 10px 30px),repeating-linear-gradient(90deg,#EFE7D2 0 28px,#B9AC8C 28px 30px);
  background-size:100% 55%,100% 100%;background-repeat:no-repeat}
 ::selection{background:rgba(197,155,39,.4)}
